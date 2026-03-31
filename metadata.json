@@ -1,0 +1,5 @@
+{
+  "name": "NEURAL_SORT: THE KINETIC LAB",
+  "description": "A high-performance sorting algorithm visualizer with real-time metrics and theoretical insights.",
+  "requestFramePermissions": []
+}
